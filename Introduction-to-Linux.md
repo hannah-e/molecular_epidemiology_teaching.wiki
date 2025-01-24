@@ -248,10 +248,10 @@ Using chmod (symbolic method)
 
 Examples:
 - Give execute permission for Owner
-> `chmod u=x file.txt`
+> `chmod u=rwx file.txt`
 
-- Remove write permission for group members
-> `chmod g-w`
+- Remove read permission for group members
+> `chmod g-r`
 
 <br />
 
