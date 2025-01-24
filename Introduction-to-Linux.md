@@ -1,0 +1,256 @@
+## Practical 1: Introduction to Linux
+
+- Josine Min
+
+* * *
+
+### Objectives
+
+-	Get familiar working in a Linux environment
+-	Learn some simple Linux commands
+
+* * *
+
+### Material
+
+We’ll be working on a HPC’s system, BlueCrystal Phase 4, (BC4). Connecting to a HPC system will require a secure protocol. 
+You will need to have:
+- A Secure Shell (SSH) ([PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) for windows (UoB users: You can install this from `Software Center`) and `Terminal` for mac (automatically installed))
+- A VPN service to connect to the University of Bristol with `UoB username` and `password`.
+
+> Hostname: bc4login.acrc.bris.ac.uk
+
+- Secure FTP (SFTP) clients for connecting and transferring files (Windows: [WinSCP](https://winscp.net/eng/index.php) - UoB users: You can install this from `Software Center`) Mac: [FileZilla](https://filezilla-project.org/)).
+* * *
+
+### Background
+
+Linux is an open source (free), Unix-like Operating System (OS) family. We use Linux as the Operating System in High Performance Computing HPC.
+
+Genetic epidemiologists tend to work in a Linux Environment for several reasons:
+
+- File sizes are generally large and so more easily stored on a cluster rather than a personal machine. It also means in a department, only one copy of the data is needed for many researchers to work on. 
+
+- Lot of genetic software has been written for the Linux environment.
+
+- Using a cluster (HPC system) means you can run jobs in parallel (e.g. analyses for each chromosome can be run at the same time, on different nodes).
+
+We mainly use the command line on the HPC systems , e.g. terminal, console.
+
+<br />
+
+### Logging on from a windows machine
+
+To connect to the VPN, locate and click on the `F5` icon in the toolbar. Click `Connect`.
+
+Log into the University of Bristol sign-in page if you are prompted.
+
+If you are successful you'll see 'Connected' when you click on the F5 icon in the toolbar.
+
+From `All Programs` launch the program `PuTTy`.
+
+The Host Name is `bc4login.acrc.bris.ac.uk`. Click `Open`.
+
+Type your `username` `{enter}` `password` `{enter}`.
+
+You should now see a command line that looks like: 	`[username@bc4login1 ~]$`
+
+<br /> 
+
+#### Change font of screen for PuTTY users
+If you want to share screen with others then you need to change font of screen. 
+
+Right click on top left icon (little computers)
+
+Go to `Change Settings` > `Appearance` > `Change font to 16`. You may need to start a new Terminal to see the changes.
+
+### Logging on from a mac machine
+To connect to the VPN, click the `F5 Access` in the menu bar. 
+
+Select `Connect to UoB VPN` to connect.
+ 
+If you are successful you'll see a green filled circle next to the F5 Access icon in the toolbar.
+
+Log into the University of Bristol sign-in page if you are prompted with your UoB login.
+
+In the `Applications` folder go to `Utilities` and launch the program `Terminal` (a built-in `ssh` client).
+
+Type the following (remember to replace username with your UoB username below):
+
+`ssh username@bc4login.acrc.bris.ac.uk`
+
+Type your `password` `{enter}`.
+
+You should now see a command line that looks like: 	`[username@bc4login1 ~]$`
+
+<br /> 
+
+#### Change font of screen for Terminal users
+If you want to share screen with others then you need to change font of Terminal app on your Mac. 
+
+`Choose Terminal` > `Preferences`, click `Profiles`, then click `Text.` 
+
+You can change font to 16 if needed. 
+
+### The empty screen!
+The biggest challenge with working on linux is the lack of any point-and-click GUI interface. You need to interact with the computer by typing commands to the command line. In this session we will look at how you navigate around your Linux environment, organise and look at your files.
+
+![linux](https://user-images.githubusercontent.com/8133321/74757337-c3510080-526d-11ea-9e31-8a711c4aee80.png)
+ and not this:
+![windows](https://user-images.githubusercontent.com/8133321/74757536-06ab6f00-526e-11ea-8a7a-c0929dbf0bbc.png)
+
+### Navigating the directories
+Linux has a hierarchical file structure (just like a windows or mac machine). So you need to get used to moving up and down the file structure to get to where you want to be.
+
+![hierarchy](https://user-images.githubusercontent.com/8133321/74757569-1460f480-526e-11ea-95fc-c51ed5b12c2f.png)
+
+When you log onto bluecrystal you land in your home directory (shortcut `~`). You can find the full pathname of your current directory by using the following command:
+<br />
+>`pwd`	This returns (prints) the current working directory (wd)
+<br />
+
+If you use bluecrystal for the first time, this directory should currently be empty. Check this with the following command:
+<br />
+> `ls`	This lists the contents of the current directory.
+
+<br />
+This is very similar to opening windows explorer (on a windows machine) or Finder (on a mac). Where you have an empty home directory.
+
+
+As the directory is empty we will make some new files and folders.
+<br />
+> `mkdir test_dir`     mkdir will make a new directory in your current directory
+<br />
+
+We can then use the following command to 'change' into this directory
+<br />
+> `cd test_dir` This changes directory to `test_dir` (within the current directory)
+> Now use `pwd` again to see where you are now, and `ls` to see what is there.
+<br />
+
+You can move 'up' the directory structure by using:
+<br />
+ > `cd ..` 
+
+`..`denotes 'one directory up'<br />
+`.`denotes 'current directory'<br />
+`~` denotes 'home directory' <br />
+and `/` denotes 'root directory'
+<br />
+
+> Have a play using `cd` to change up and down directories, using `pwd` and `ls` to check where you are, and using `cd ~` if you ever get "lost"
+<br />
+
+### Generating and viewing files
+Now we know how to move around, lets look at making and viewing files.
+<br />
+> change into the test_dir (check with `pwd`)
+<br />
+Use the following command to make a new file:
+<br />
+
+> echo "I love genetic epidemiology" > file.txt
+
+> Now use `ls` to see what is in the test_dir folder
+<br />
+
+You should see your new file listed.
+Now how do we view this file? Depending on how much of the file you want to view there are a few options. This will become useful in the next session. But the most common options are:
+<br />
+> `cat file.txt`
+
+> `head file.txt`
+
+> `tail file.txt`
+
+> `less -S file.txt` - NB you'll need to press 'q' to 'quit' the less view
+
+<br />
+
+`head {file}`	This shows the top 10 rows of a file
+
+`tail {file}`	This shows the bottom 10 rows of a file
+
+`cat {file}`    This command is really for concatenating >1 file, but as the default is to print the output to the screen, it's a quick way to view the entire contents of one file.
+
+`less	{file}` 	Shows the first page of a file. The option `-S` before `{file}` can be really useful if rows are really long as it only initially shows the top left corner of the file. Typing `q` quits less.
+<br />
+<br />
+
+Another useful command to get a feel for the contents of a file is:
+<br />
+> `wc file.txt`	  This tells you the number of rows, words and characters in a file.
+
+> `wc -l file.txt`	The -l option returns only the number of rows.
+
+<br />
+
+### Transferring files
+
+In order to download files we will have to copy them across from the server to our local computers using an SFTP client.
+
+### Transferring files to a windows machine
+
+Open up `WinSCP` (from the Start menu), and connect using the same credentials as you have used in `PuTTY`. Once connected you should be able to navigate to the folder `test_dir`. You should be able to find your file `file.txt`. Try to download `file.txt`.
+
+### Transferring files to a mac machine
+
+Go to `Applications` and open `Filezilla`. Connect to bluecrystal using the same credentials as to login and set port to 22. On the left site select your local site where you want to copy the file to. On the right site, navigate to the folder `test_dir`. At the bottom right part you should be able to find your file `file.txt`. Try to download `file.txt`.
+<br />
+
+<br />
+
+### Removing a file
+ 
+We might want to delete a file or directory. Go back to the terminal (black screen) and type:
+<br />
+
+> `ls`
+
+> `rm file.txt`
+
+> `ls`
+
+> `cd ..`
+
+> `ls`
+
+> `rmdir test_dir`
+
+> `ls`
+<br />
+
+### Software
+
+There are a many software packages installed on bluecrystal. To see all the modules that are available use:
+<br />
+
+> `module avail`
+
+<br />
+
+We are going to use PLINK2 later in the course. Type
+
+> `plink`
+
+You need to load it like this:
+
+> `module load apps/plink/2.00`
+
+> `plink`
+
+### Summary
+
+These are the basics for navigating around a Linux file system. In the next practical we will use some of these basic commands to look at some genetic files.
+You can find more information on Linux commands in the:
+
+Linux beginners guide: https://github.com/MRCIEU/genetic-epidemiology-practicals/wiki/Linux-beginners-guide
+and, 
+<br />
+the Linux commands glossary: https://github.com/MRCIEU/genetic-epidemiology-practicals/wiki/Linux-commands-glossary
+
+
+
+
+
+
