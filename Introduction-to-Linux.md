@@ -1,6 +1,6 @@
 ## Practical 1: Introduction to Linux
 
-- Josine Min
+- Josine Min & Hannah Elliott
 
 * * *
 
@@ -14,18 +14,19 @@
 ### Material
 
 We’ll be working on a HPC’s system, BlueCrystal Phase 4, (BC4). Connecting to a HPC system will require a secure protocol. 
+
 You will need to have:
-- A Secure Shell (SSH) ([PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) for windows (UoB users: You can install this from `Software Center`) and `Terminal` for mac (automatically installed))
-- A VPN service to connect to the University of Bristol with `UoB username` and `password`.
+- A Secure Shell (SSH) ([PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) for windows (UoB users: You can install this from `Company Portal`) and `Terminal` for mac (automatically installed))
+- VPN service to connect to the University of Bristol with `UoB username` and `password` (if connecting off-campus). See https://uob.sharepoint.com/sites/itservices/SitePages/vpn-connect.aspx for instructions of how to download.
 
 > Hostname: bc4login.acrc.bris.ac.uk
 
-- Secure FTP (SFTP) clients for connecting and transferring files (Windows: [WinSCP](https://winscp.net/eng/index.php) - UoB users: You can install this from `Software Center`) Mac: [FileZilla](https://filezilla-project.org/)).
+- Secure FTP (SFTP) clients for connecting and transferring files (Windows: [WinSCP](https://winscp.net/eng/index.php) - UoB users: You can install this from `Company Portal`) Mac: [FileZilla](https://filezilla-project.org/)).
 * * *
 
 ### Background
 
-Linux is an open source (free), Unix-like Operating System (OS) family. We use Linux as the Operating System in High Performance Computing HPC.
+Linux is an open source (free), Unix-like Operating System (OS) family. We use Linux as the Operating System in High Performance Computing (HPC).
 
 Genetic epidemiologists tend to work in a Linux Environment for several reasons:
 
@@ -39,13 +40,30 @@ We mainly use the command line on the HPC systems , e.g. terminal, console.
 
 <br />
 
+### Overview of the HPC
+![compute_cluster](https://github.com/user-attachments/assets/f56188c3-571f-432f-a093-78d80ff84dbf)
+
+<br />
+
+The following is a simple flow of usage of the HPC:
+
+- When logging onto the HPC, users arrive at the "login node". 
+
+- submission scripts are submitted to the login node, detailing the analysis script to run, the amount of memory needed, the amount of compute time etc
+
+- submitted submission scripts join a queue system as a "job"
+
+- jobs are sent to an available "compute node" where the analysis script is run
+
+
 ### Logging on from a windows machine
 
-To connect to the VPN, locate and click on the `F5` icon in the toolbar. Click `Connect`.
+To connect to the VPN, locate and click on the `F5` or `Big-IP Edge Client` icon in the toolbar. Click `Connect`.
 
 Log into the University of Bristol sign-in page if you are prompted.
 
 If you are successful you'll see 'Connected' when you click on the F5 icon in the toolbar.
+
 
 From `All Programs` launch the program `PuTTy`.
 
@@ -63,6 +81,8 @@ If you want to share screen with others then you need to change font of screen.
 Right click on top left icon (little computers)
 
 Go to `Change Settings` > `Appearance` > `Change font to 16`. You may need to start a new Terminal to see the changes.
+
+<br /> 
 
 ### Logging on from a mac machine
 To connect to the VPN, click the `F5 Access` in the menu bar. 
@@ -91,12 +111,15 @@ If you want to share screen with others then you need to change font of Terminal
 `Choose Terminal` > `Preferences`, click `Profiles`, then click `Text.` 
 
 You can change font to 16 if needed. 
+<br /> 
 
 ### The empty screen!
 The biggest challenge with working on linux is the lack of any point-and-click GUI interface. You need to interact with the computer by typing commands to the command line. In this session we will look at how you navigate around your Linux environment, organise and look at your files.
 
 ![linux](https://user-images.githubusercontent.com/8133321/74757337-c3510080-526d-11ea-9e31-8a711c4aee80.png)
+
  and not this:
+
 ![windows](https://user-images.githubusercontent.com/8133321/74757536-06ab6f00-526e-11ea-8a7a-c0929dbf0bbc.png)
 
 ### Navigating the directories
@@ -149,7 +172,7 @@ Now we know how to move around, lets look at making and viewing files.
 Use the following command to make a new file:
 <br />
 
-> echo "I love genetic epidemiology" > file.txt
+> echo "I love molecular epidemiology" > file.txt
 
 > Now use `ls` to see what is in the test_dir folder
 <br />
