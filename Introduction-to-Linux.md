@@ -1,6 +1,6 @@
 ## Practical 1: Introduction to Linux
 
-- Josine Min & Hannah Elliott
+- Written by Josine Min; adapted by Hannah Elliott
 
 * * *
 
@@ -22,13 +22,14 @@ You will need to have:
 > Hostname: bc4login.acrc.bris.ac.uk
 
 - Secure FTP (SFTP) clients for connecting and transferring files (Windows: [WinSCP](https://winscp.net/eng/index.php) - UoB users: You can install this from `Company Portal`) Mac: [FileZilla](https://filezilla-project.org/)).
+
 * * *
 
 ### Background
 
 Linux is an open source (free), Unix-like Operating System (OS) family. We use Linux as the Operating System in High Performance Computing (HPC).
 
-Genetic epidemiologists tend to work in a Linux Environment for several reasons:
+Genetic/epigenetic epidemiologists tend to work in a Linux Environment for several reasons:
 
 - File sizes are generally large and so more easily stored on a cluster rather than a personal machine. It also means in a department, only one copy of the data is needed for many researchers to work on. 
 
@@ -49,12 +50,13 @@ The following is a simple flow of usage of the HPC:
 
 - When logging onto the HPC, users arrive at the "login node". 
 
-- submission scripts are submitted to the login node, detailing the analysis script to run, the amount of memory needed, the amount of compute time etc
+- submission scripts are submitted to the login node, detailing the analysis script to run, the amount of memory needed, the amount of compute time needed etc
 
 - submitted submission scripts join a queue system as a "job"
 
 - jobs are sent to an available "compute node" where the analysis script is run
 
+* * *
 
 ### Logging on from a windows machine
 
@@ -112,15 +114,22 @@ If you want to share screen with others then you need to change font of Terminal
 
 You can change font to 16 if needed. 
 <br /> 
+<br />
+* * *
 
 ### The empty screen!
 The biggest challenge with working on linux is the lack of any point-and-click GUI interface. You need to interact with the computer by typing commands to the command line. In this session we will look at how you navigate around your Linux environment, organise and look at your files.
 
-![linux](https://user-images.githubusercontent.com/8133321/74757337-c3510080-526d-11ea-9e31-8a711c4aee80.png)
+
+![bc4](https://github.com/user-attachments/assets/b3415d85-af14-4869-9bcd-15911db8f1c7)
+
 
  and not this:
 
+
 ![windows](https://user-images.githubusercontent.com/8133321/74757536-06ab6f00-526e-11ea-8a7a-c0929dbf0bbc.png)
+
+<br />
 
 ### Navigating the directories
 Linux has a hierarchical file structure (just like a windows or mac machine). So you need to get used to moving up and down the file structure to get to where you want to be.
@@ -208,13 +217,53 @@ Another useful command to get a feel for the contents of a file is:
 
 <br />
 
+### Checking and changing file permissions with chmod
+The chmod command is used to manage access permissions of files and directories in Linux.
+
+There are three types of users:
+- Owner: The user who owns the file.
+- Group: Users who are members of the file's group.
+- Others: All other users.
+
+There are three types of permissions:
+- Read (r): Allows viewing the file's contents.
+- Write (w): Allows modifying the file.
+- Execute (x): Allows running the file as a program.
+
+<br />
+
+Permissions can be viewed using the `ls -l` command:
+> `ls -l file.txt`
+
+Using chmod (symbolic method)
+> `chmod [OPTIONS] [ugoa][-+=]perms... FILE`
+
+- `u` Owner
+- `g` Group
+- `o` Others
+- `a` All users
+- `+` Adds permission
+- `-` Removes Permission
+- `=` Sets exact permission
+
+Examples:
+- Give execute permission for Owner
+> `chmod u=x file.txt`
+
+- Remove write permission for group members
+> `chmod g-w`
+
+<br />
+
 ### Transferring files
 
 In order to download files we will have to copy them across from the server to our local computers using an SFTP client.
 
+<br />
 ### Transferring files to a windows machine
 
-Open up `WinSCP` (from the Start menu), and connect using the same credentials as you have used in `PuTTY`. Once connected you should be able to navigate to the folder `test_dir`. You should be able to find your file `file.txt`. Try to download `file.txt`.
+Open up `WinSCP` (from the Start menu), and connect using the same credentials as you have used in `PuTTY`. Once connected you should be able to navigate to the folder `test_dir`. Local files are shown on the left hand panel. BC4 files are shown in the right hand panel. You should be able to find your file `file.txt`. Try to download `file.txt` by dragging it to the local folder location you want to move it to.
+<br />
 
 ### Transferring files to a mac machine
 
@@ -252,7 +301,7 @@ There are a many software packages installed on bluecrystal. To see all the modu
 
 <br />
 
-We are going to use PLINK2 later in the course. Type
+We are going to use PLINK2 in the GWAS practical. Type
 
 > `plink`
 
@@ -265,12 +314,7 @@ You need to load it like this:
 ### Summary
 
 These are the basics for navigating around a Linux file system. In the next practical we will use some of these basic commands to look at some genetic files.
-You can find more information on Linux commands in the:
 
-Linux beginners guide: https://github.com/MRCIEU/genetic-epidemiology-practicals/wiki/Linux-beginners-guide
-and, 
-<br />
-the Linux commands glossary: https://github.com/MRCIEU/genetic-epidemiology-practicals/wiki/Linux-commands-glossary
 
 
 
