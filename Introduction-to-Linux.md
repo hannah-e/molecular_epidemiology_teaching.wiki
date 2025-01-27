@@ -217,6 +217,26 @@ Another useful command to get a feel for the contents of a file is:
 
 <br />
 
+<br />
+
+### Editing a file using nano
+ 
+Nano is a text editor that we can use for editing files in Linux.
+
+- open `file.txt` using nano
+
+> `nano file.txt`
+
+- edit the file contents
+> type `I can edit a file!`
+
+- save the file with edits by selecting exit
+> `^X` (this is control X)
+
+- follow nano prompts to save file as `file.txt`
+
+<br />
+
 ### Checking and changing file permissions with chmod
 The chmod command is used to manage access permissions of files and directories in Linux.
 
@@ -255,27 +275,6 @@ Examples:
 
 <br />
 
-<br />
-
-### Editing a file using nano
- 
-Nano is a text editor that we can use for editing files in Linux.
-
-- open `file.txt` using nano
-
-> `nano file.txt`
-
-- edit the file contents
-> type `I can edit a file!`
-
-- save the file with edits by selecting exit
-> `^X` (this is control X)
-
-- follow nano prompts to save file as `file.txt`
-
-
-
-<br />
 
 
 ### Transferring files
