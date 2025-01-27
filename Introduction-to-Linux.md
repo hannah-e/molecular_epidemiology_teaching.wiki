@@ -282,12 +282,12 @@ Examples:
 In order to download files we will have to copy them across from the server to our local computers using an SFTP client.
 
 <br />
-### Transferring files to a windows machine
+- Transferring files to a windows machine
 
 Open up `WinSCP` (from the Start menu), and connect using the same credentials as you have used in `PuTTY`. Once connected you should be able to navigate to the folder `test_dir`. Local files are shown on the left hand panel. BC4 files are shown in the right hand panel. You should be able to find your file `file.txt`. Try to download `file.txt` by dragging it to the local folder location you want to move it to.
 <br />
 
-### Transferring files to a mac machine
+- Transferring files to a mac machine
 
 Go to `Applications` and open `Filezilla`. Connect to bluecrystal using the same credentials as to login and set port to 22. On the left site select your local site where you want to copy the file to. On the right site, navigate to the folder `test_dir`. At the bottom right part you should be able to find your file `file.txt`. Try to download `file.txt`.
 <br />
