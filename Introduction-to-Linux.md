@@ -255,6 +255,29 @@ Examples:
 
 <br />
 
+<br />
+
+### Editing a file using nano
+ 
+Nano is a text editor that we can use for editing files in Linux.
+
+- open `file.txt` using nano
+
+> `nano file.txt`
+
+- edit the file contents
+> type `I can edit a file!`
+
+- save the file with edits by selecting exit
+> `^X` (this is control X)
+
+- follow nano prompts to save file as `file.txt`
+
+
+
+<br />
+
+
 ### Transferring files
 
 In order to download files we will have to copy them across from the server to our local computers using an SFTP client.
