@@ -329,7 +329,7 @@ We are going to use PLINK2 in the GWAS practical. Type
 
 You need to load it like this:
 
-> `module load apps/plink/2.00`
+> `module add apps/plink2`
 
 > `plink`
 
