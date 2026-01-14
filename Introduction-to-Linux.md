@@ -121,14 +121,11 @@ You can change font to 16 if needed.
 The biggest challenge with working on linux is the lack of any point-and-click GUI interface. You need to interact with the computer by typing commands to the command line. In this session we will look at how you navigate around your Linux environment, organise and look at your files.
 
 
-![bc4](https://github.com/user-attachments/assets/b3415d85-af14-4869-9bcd-15911db8f1c7)
-
+![BP](https://github.com/user-attachments/assets/538ea973-effe-4ba6-9c41-2a73da4c1f82)
 
  and not this:
 
-
-![windows](https://user-images.githubusercontent.com/8133321/74757536-06ab6f00-526e-11ea-8a7a-c0929dbf0bbc.png)
-
+![windows](https://github.com/user-attachments/assets/2c3f17fc-b458-4bf9-a288-0b8ac1103517)
 <br />
 
 ### Navigating the directories
@@ -136,12 +133,12 @@ Linux has a hierarchical file structure (just like a windows or mac machine). So
 
 ![hierarchy](https://user-images.githubusercontent.com/8133321/74757569-1460f480-526e-11ea-95fc-c51ed5b12c2f.png)
 
-When you log onto bluecrystal you land in your home directory (shortcut `~`). You can find the full pathname of your current directory by using the following command:
+When you log onto BluePebble you land in your home directory (shortcut `~`). You can find the full pathname of your current directory by using the following command:
 <br />
 >`pwd`	This returns (prints) the current working directory (wd)
 <br />
 
-If you use bluecrystal for the first time, this directory should currently be empty. Check this with the following command:
+If you use BluePebble for the first time, this directory should currently be empty. Check this with the following command:
 <br />
 > `ls`	This lists the contents of the current directory.
 
@@ -284,12 +281,12 @@ In order to download files we will have to copy them across from the server to o
 <br />
 - Transferring files to a windows machine
 
-Open up `WinSCP` (from the Start menu), and connect using the same credentials as you have used in `PuTTY`. Once connected you should be able to navigate to the folder `test_dir`. Local files are shown on the left hand panel. BC4 files are shown in the right hand panel. You should be able to find your file `file.txt`. Try to download `file.txt` by dragging it to the local folder location you want to move it to.
+Open up `WinSCP` (from the Start menu), and connect using the same credentials as you have used in `PuTTY`. Once connected you should be able to navigate to the folder `test_dir`. Local files are shown on the left hand panel. BluePebble files are shown in the right hand panel. You should be able to find your file `file.txt`. Try to download `file.txt` by dragging it to the local folder location you want to move it to.
 <br />
 
 - Transferring files to a mac machine
 
-Go to `Applications` and open `Filezilla`. Connect to bluecrystal using the same credentials as to login and set port to 22. On the left site select your local site where you want to copy the file to. On the right site, navigate to the folder `test_dir`. At the bottom right part you should be able to find your file `file.txt`. Try to download `file.txt`.
+Go to `Applications` and open `Filezilla`. Connect to BluePebble using the same credentials as to login and set port to 22. On the left site select your local site where you want to copy the file to. On the right site, navigate to the folder `test_dir`. At the bottom right part you should be able to find your file `file.txt`. Try to download `file.txt`.
 <br />
 
 <br />
@@ -316,7 +313,7 @@ We might want to delete a file or directory. Go back to the terminal (black scre
 
 ### Software
 
-There are a many software packages installed on bluecrystal. To see all the modules that are available use:
+There are a many software packages installed on BluePebble. To see all the modules that are available use:
 <br />
 
 > `module avail`
