@@ -13,13 +13,13 @@
 
 ### Material
 
-We’ll be working on a HPC’s system, BlueCrystal Phase 4, (BC4). Connecting to a HPC system will require a secure protocol. 
+We will be working on a University of Bristol High Performance Computing (HPC) system, BluePebble (BP). Connecting to a HPC system will require a secure protocol. 
 
 You will need to have:
 - A Secure Shell (SSH) ([PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) for windows (UoB users: You can install this from `Company Portal`) and `Terminal` for mac (automatically installed))
 - VPN service to connect to the University of Bristol with `UoB username` and `password` (if connecting off-campus). See https://uob.sharepoint.com/sites/itservices/SitePages/vpn-connect.aspx for instructions of how to download.
 
-> Hostname: bc4login.acrc.bris.ac.uk
+> Hostname: bp1-login.acrc.bris.ac.uk
 
 - Secure FTP (SFTP) clients for connecting and transferring files (Windows: [WinSCP](https://winscp.net/eng/index.php) - UoB users: You can install this from `Company Portal`) Mac: [FileZilla](https://filezilla-project.org/)).
 
@@ -69,11 +69,11 @@ If you are successful you'll see 'Connected' when you click on the F5 icon in th
 
 From `All Programs` launch the program `PuTTy`.
 
-The Host Name is `bc4login.acrc.bris.ac.uk`. Click `Open`.
+The Host Name is `bp1-login.acrc.bris.ac.uk`. Click `Open`.
 
 Type your `username` `{enter}` `password` `{enter}`.
 
-You should now see a command line that looks like: 	`[username@bc4login1 ~]$`
+You should now see a command line that looks like: 	`[username@bp1-login01 ~]$`
 
 <br /> 
 
@@ -99,11 +99,11 @@ In the `Applications` folder go to `Utilities` and launch the program `Terminal`
 
 Type the following (remember to replace username with your UoB username below):
 
-`ssh username@bc4login.acrc.bris.ac.uk`
+`ssh username@bp1login.acrc.bris.ac.uk`
 
 Type your `password` `{enter}`.
 
-You should now see a command line that looks like: 	`[username@bc4login1 ~]$`
+You should now see a command line that looks like: 	`[username@bp1-login01 ~]$`
 
 <br /> 
 
