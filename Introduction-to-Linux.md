@@ -316,19 +316,19 @@ We might want to delete a file or directory. Go back to the terminal (black scre
 There are a many software packages installed on BluePebble. To see all the modules that are available use:
 <br />
 
-> `module avail`
+> `module spider`
 
 <br />
 
 We are going to use PLINK2 in the GWAS practical. Type
 
-> `plink`
+> `plink2`
 
 You need to load it like this:
 
 > `module add apps/plink2`
 
-> `plink`
+> `plink2`
 
 ### Summary
 
